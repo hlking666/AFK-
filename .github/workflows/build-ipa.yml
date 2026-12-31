@@ -1,4 +1,4 @@
-名称：构建 IPA: build-ipa
+name: build-ipa
 
 on:
   push:
